@@ -75,6 +75,6 @@ jobs:
           persist-credentials: false
 
       - name: Lint Markdown
-        uses: rvben/rumdl@77222b8817202baa27de547c45cc8bc4b3dd0518 # v0.3.10
+        uses: rvben/rumdl@6727796b920b636834dfc08df224ecd27d5a8d9d # v0.4.0
         with:
           version: 0.2.64
