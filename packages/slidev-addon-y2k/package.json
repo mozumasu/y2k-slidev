@@ -21,10 +21,10 @@
     "vue": "^3"
   },
   "dependencies": {
-    "@slidev/types": "^53.5.2",
+    "@slidev/types": "^54.0.0",
     "slidev-theme-y2k": "workspace:*"
   },
   "devDependencies": {
-    "@slidev/cli": "^53.5.2"
+    "@slidev/cli": "^54.0.0"
   }
 }
